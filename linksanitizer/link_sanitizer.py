@@ -52,9 +52,9 @@ class LinkSanitizer(commands.Cog):
             "pixiv.net": "phixiv.net",
             "www.pixiv.net": "phixiv.net",
             "tiktok.com": "tnktok.com",
-            "www.tiktok.com": "tfxktok.com",
-            "vm.tiktok.com": "tfxktok.com",
-            "vt.tiktok.com": "tfxktok.com"
+            "www.tiktok.com": "tnktok.com",
+            "vm.tiktok.com": "tnktok.com",
+            "vt.tiktok.com": "tnktok.com"
         }
 
         for url in urls:
