@@ -51,7 +51,7 @@ class LinkSanitizer(commands.Cog):
             "www.deviantart.com": "fxdeviantart.com",
             "pixiv.net": "phixiv.net",
             "www.pixiv.net": "phixiv.net",
-            "tiktok.com": "tfxktok.com",
+            "tiktok.com": "tnktok.com",
             "www.tiktok.com": "tfxktok.com",
             "vm.tiktok.com": "tfxktok.com",
             "vt.tiktok.com": "tfxktok.com"
